@@ -195,7 +195,7 @@ const { t } = usePreferences();
 }
 .hero-text-link {
   font-size: 11px;
-  display: inline-flex;
+  display: none;
   gap: 12px;
   align-items: center;
 }
